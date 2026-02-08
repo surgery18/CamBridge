@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SimCam Remote Capture</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="camera-page">
+    <main class="camera-shell">
+      <h1>SimCam Remote Capture</h1>
+      <p id="connectionStatus">Connecting...</p>
+
+      <section class="preview-panel">
+        <video id="preview" playsinline autoplay muted></video>
+        <canvas id="captureCanvas" hidden></canvas>
+        <img id="capturedImage" alt="Captured preview" hidden />
+      </section>
+
+      <section id="errorPanel" class="error-panel" hidden></section>
+
+      <section class="controls">
+        <button id="flipBtn" type="button">Flip Camera</button>
+        <button id="torchBtn" type="button">Torch</button>
+        <button id="captureBtn" type="button">Take Photo</button>
+        <button id="retakeBtn" type="button" hidden>Retake</button>
+        <button id="sendBtn" type="button" hidden>Send</button>
+      </section>
+
+      <p id="resultText"></p>
+    </main>
+
+    <script>
+      window.SIMCAM_SESSION_ID = "__SESSION_ID__";
+    </script>
+    <script src="/camera.js"></script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SimCam Bridge Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="dashboard">
+      <section class="dashboard-card">
+        <h1>SimCam Bridge</h1>
+        <p>Create a session, scan the QR with your phone, and capture a photo for iOS Simulator.</p>
+        <div class="row">
+          <button id="createSessionBtn" type="button">Create New Session</button>
+          <button id="cancelSessionBtn" type="button" disabled>Cancel Session</button>
+        </div>
+      </section>
+
+      <section class="dashboard-card">
+        <h2>Session</h2>
+        <p><strong>Session ID</strong></p>
+        <span id="sessionId" class="code">(none)</span>
+        <p><strong>Sender URL</strong></p>
+        <span id="senderUrl" class="code">(none)</span>
+        <p><strong>Receiver WS URL</strong></p>
+        <span id="receiverWsUrl" class="code">(none)</span>
+        <p><strong>Status</strong></p>
+        <span id="status" class="code">idle</span>
+      </section>
+
+      <section class="dashboard-card">
+        <h2>Scan QR</h2>
+        <div class="qr-frame">
+          <img id="qrImage" alt="Session QR code" />
+        </div>
+      </section>
+
+      <section class="dashboard-card">
+        <h2>Last photo</h2>
+        <img id="lastPhoto" class="thumbnail" alt="Last captured photo" hidden />
+      </section>
+    </main>
+    <script src="/dashboard.js"></script>
+  </body>
+</html>
